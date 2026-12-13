@@ -3,7 +3,7 @@
 #
 # mesher-tunnel installer and updater.
 #
-#   curl -fsSL https://raw.githubusercontent.com/agentrq/mesher-tunnel/main/setup/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/meshersh/mesher-tunnel/main/setup/install.sh | sh
 #
 # It downloads the release archive for this machine from GitHub Releases,
 # verifies it against the release's checksums.txt, and puts `mesher-tunnel`
@@ -36,7 +36,7 @@
 
 set -eu
 
-REPO="agentrq/mesher-tunnel"
+REPO="meshersh/mesher-tunnel"
 API="https://api.github.com/repos/$REPO/releases"
 DOWNLOADS="https://github.com/$REPO/releases/download"
 RELEASES_PAGE="https://github.com/$REPO/releases"

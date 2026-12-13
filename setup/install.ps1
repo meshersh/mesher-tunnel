@@ -2,7 +2,7 @@
 #
 # mesher-tunnel installer and updater for Windows.
 #
-#   irm https://raw.githubusercontent.com/agentrq/mesher-tunnel/main/setup/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/meshersh/mesher-tunnel/main/setup/install.ps1 | iex
 #
 # It downloads the release archive for this machine from GitHub Releases,
 # verifies it against the release's checksums.txt (mandatory, no flag skips
@@ -22,7 +22,7 @@
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 
-$Repo = 'agentrq/mesher-tunnel'
+$Repo = 'meshersh/mesher-tunnel'
 $Api = "https://api.github.com/repos/$Repo/releases"
 $Downloads = "https://github.com/$Repo/releases/download"
 $ReleasesPage = "https://github.com/$Repo/releases"

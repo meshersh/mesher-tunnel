@@ -4,7 +4,7 @@
 //! and opened again after it drops, that carries calls to the local
 //! connectors and their results back.
 //!
-//! [`PROTOCOL.md`]: https://github.com/agentrq/mesher-tunnel/blob/main/PROTOCOL.md
+//! [`PROTOCOL.md`]: https://github.com/meshersh/mesher-tunnel/blob/main/PROTOCOL.md
 
 use std::collections::HashMap;
 use std::sync::{Arc, Mutex, PoisonError};

@@ -1,7 +1,7 @@
 # mesher-tunnel
 
 `mesher-tunnel` puts the MCP servers and command-line tools on your own
-machine behind [mesher](https://github.com/agentrq/mesher). You enrol the
+machine behind [mesher](https://github.com/meshersh/mesher). You enrol the
 machine once, from a browser where you are signed in to mesher, and list the
 connectors it serves. `mesher-tunnel serve` then keeps one outgoing WebSocket
 open to the server, so nothing listens on your machine. mesher shows each
@@ -23,17 +23,17 @@ Each connector is one of three kinds:
 Linux and macOS:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/agentrq/mesher-tunnel/main/setup/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/meshersh/mesher-tunnel/main/setup/install.sh | sh
 ```
 
 Windows, from a regular (not elevated) PowerShell window:
 
 ```powershell
-irm https://raw.githubusercontent.com/agentrq/mesher-tunnel/main/setup/install.ps1 | iex
+irm https://raw.githubusercontent.com/meshersh/mesher-tunnel/main/setup/install.ps1 | iex
 ```
 
 Both download the release for your machine from
-[GitHub Releases](https://github.com/agentrq/mesher-tunnel/releases). They
+[GitHub Releases](https://github.com/meshersh/mesher-tunnel/releases). They
 refuse to install anything that does not match the release's
 `checksums.txt`, and run again to update. The binary goes to `~/.local/bin`,
 or `%LOCALAPPDATA%\Programs\mesher-tunnel` on Windows. Neither script needs
@@ -45,7 +45,7 @@ You can set these before running a script:
   instead of the latest.
 - `MESHER_TUNNEL_INSTALL_DIR` installs somewhere else.
 
-To build from source instead, run `cargo install --git https://github.com/agentrq/mesher-tunnel`.
+To build from source instead, run `cargo install --git https://github.com/meshersh/mesher-tunnel`.
 
 ## Walkthrough
 
