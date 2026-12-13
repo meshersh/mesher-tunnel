@@ -5,7 +5,7 @@ edition = "2024"
 rust-version = "1.88"
 license = "Apache-2.0"
 description = "Connects the MCP servers and command-line tools on your machine to a mesher server."
-repository = "https://github.com/agentrq/mesher-tunnel"
+repository = "https://github.com/meshersh/mesher-tunnel"
 readme = "README.md"
 publish = false
 

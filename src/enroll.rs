@@ -4,7 +4,7 @@
 //! [`PROTOCOL.md`] §1): the machine shows a code, a person approves it
 //! from a browser signed in to mesher, and the machine gets its token.
 //!
-//! [`PROTOCOL.md`]: https://github.com/agentrq/mesher-tunnel/blob/main/PROTOCOL.md
+//! [`PROTOCOL.md`]: https://github.com/meshersh/mesher-tunnel/blob/main/PROTOCOL.md
 
 use std::io::Write;
 use std::time::{Duration, Instant};

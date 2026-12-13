@@ -3,7 +3,7 @@
 How `mesher-tunnel` enrols with a mesher server and then carries tool calls
 from the server to the machine it runs on. Protocol version **1**.
 
-The server side lives in [agentrq/mesher](https://github.com/agentrq/mesher)
+The server side lives in [meshersh/mesher](https://github.com/meshersh/mesher)
 (`crates/domain/src/tunnel`). Both sides test against the example frames in
 [`protocol/frames/`](protocol/frames), so a change to this file is a change to
 those frames and to both test suites.

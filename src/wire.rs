@@ -4,7 +4,7 @@
 //! object per text message, told apart by `type`. Unknown fields are
 //! ignored, so an older or newer peer still talks to this one.
 //!
-//! [`PROTOCOL.md`]: https://github.com/agentrq/mesher-tunnel/blob/main/PROTOCOL.md
+//! [`PROTOCOL.md`]: https://github.com/meshersh/mesher-tunnel/blob/main/PROTOCOL.md
 
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
